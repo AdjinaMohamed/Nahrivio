@@ -16,3 +16,5 @@ similar in spirit: warm older guide character, kitchen/
 morning ritual scenes, big readable hook text, save/
 comment CTA. Original character/artwork, never copy
 their character, text or footage.
+- Profile picture: guide close-up mug wink (1C, chosen
+  by Med 2026-12-26), channel/profile-picture.jpg
