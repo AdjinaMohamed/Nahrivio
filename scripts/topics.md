@@ -1,2 +1,8 @@
 | Date | Topic | Hook | File |
 |---|---|---|---|
+| 2026-12-27 | Walk after meals | Nach dem Essen aufs Sofa? | scripts/2026-12-27-spaziergang-nach-essen/brief.md |
+| 2026-12-27 | Fermented foods and gut diversity | Dein Darm liebt Vielfalt, aber isst du sie auch? | scripts/2026-12-27-fermentiert-darm/brief.md |
+| 2026-12-27 | Broccoli stalk | Du schneidest die Röschen ab und wirfst den Rest weg? | scripts/2026-12-27-brokkoli-strunk/brief.md |
+| 2026-12-28 | Kale steaming vs boiling | Grünkohl gilt als Kraftpaket, aber deine Zubereitung entscheidet mit. | scripts/2026-12-28-gruenkohl-daempfen/brief.md |
+| 2026-12-28 | Eating slower | Dein Teller ist leer, bevor dein Körper überhaupt mitreden konnte. | scripts/2026-12-28-langsam-essen/brief.md |
+| 2026-12-28 | Morning daylight and sleep | Du schläfst schlecht ein, aber dein Morgen beginnt im Halbdunkel? | scripts/2026-12-28-morgenlicht/brief.md |
