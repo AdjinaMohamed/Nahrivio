@@ -17,3 +17,9 @@
   10-minute walk after meals, Reynolds et al. 2016
   Diabetologia, blood sugar 12%/22% lower. Verify,
   educational only, no medical promises.
+
+- @drnova.official reel https://www.instagram.com/reel/De0AkIgBOeC/
+  (about 489,648 views when checked, 2026-12-26):
+  eat the full rainbow, food colours and body systems.
+  Verify, no healing promises, caveat colours alone
+  do not determine benefits.
