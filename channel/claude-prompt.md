@@ -11,3 +11,7 @@ Nahrivio in every video: same character, consistent
 look, kitchen/morning ritual scenes, big readable hook
 text. Original character, do not copy @wellnesssdecodedd
 artwork. Profile picture variant to be chosen by Med.
+
+Character rule (Med, 2026-12-26): the same character
+in every video of this page, consistent look; and a
+different character for every page/channel.
