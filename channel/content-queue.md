@@ -11,3 +11,9 @@
   (about 50,004,134 views when checked, 2026-12-26):
   old-world gut and digestion rituals. Pillar: gut/
   digestion rituals, verify claims, no medical promises.
+
+- @permaipolyclinics.fortuna reel https://www.instagram.com/reel/DgWOigyCYl6/
+  (about 10,846,102 views when checked, 2026-12-26):
+  10-minute walk after meals, Reynolds et al. 2016
+  Diabetologia, blood sugar 12%/22% lower. Verify,
+  educational only, no medical promises.
