@@ -23,3 +23,7 @@
   eat the full rainbow, food colours and body systems.
   Verify, no healing promises, caveat colours alone
   do not determine benefits.
+
+- Reference reel https://www.instagram.com/reel/Dg-hPQEqjSy/
+  (Med, 2026-12-26): use what is in this video as
+  model/reference for production. Original content only.
