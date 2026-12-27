@@ -6,3 +6,6 @@
 | 2026-12-28 | Kale steaming vs boiling | Grünkohl gilt als Kraftpaket, aber deine Zubereitung entscheidet mit. | scripts/2026-12-28-gruenkohl-daempfen/brief.md |
 | 2026-12-28 | Eating slower | Dein Teller ist leer, bevor dein Körper überhaupt mitreden konnte. | scripts/2026-12-28-langsam-essen/brief.md |
 | 2026-12-28 | Morning daylight and sleep | Du schläfst schlecht ein, aber dein Morgen beginnt im Halbdunkel? | scripts/2026-12-28-morgenlicht/brief.md |
+| 2026-12-29 | Plant variety / eat the rainbow | Dein Teller hat immer dieselben drei Gemüse? | scripts/2026-12-29-pflanzenvielfalt/brief.md |
+| 2026-12-29 | Water before meals | Ein großes Glas Wasser vor dem Essen soll beim Abnehmen helfen? | scripts/2026-12-29-wasser-vor-essen/brief.md |
+| 2026-12-29 | Dietary fibre | Ballaststoffe klingen langweilig, aber warte. | scripts/2026-12-29-ballaststoffe/brief.md |
