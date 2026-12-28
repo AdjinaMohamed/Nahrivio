@@ -9,3 +9,6 @@
 | 2026-12-29 | Plant variety / eat the rainbow | Dein Teller hat immer dieselben drei Gemüse? | scripts/2026-12-29-pflanzenvielfalt/brief.md |
 | 2026-12-29 | Water before meals | Ein großes Glas Wasser vor dem Essen soll beim Abnehmen helfen? | scripts/2026-12-29-wasser-vor-essen/brief.md |
 | 2026-12-29 | Dietary fibre | Ballaststoffe klingen langweilig, aber warte. | scripts/2026-12-29-ballaststoffe/brief.md |
+| 2026-12-30 | Pulses and LDL cholesterol | Linsen, Bohnen, Kichererbsen: klingt unspektakulär, oder? | scripts/2026-12-30-huelsenfruechte/brief.md |
+| 2026-12-30 | Nuts and mortality cohort | Eine Handvoll Nüsse täglich klingt fast zu einfach. | scripts/2026-12-30-nuesse/brief.md |
+| 2026-12-30 | Sleep regularity | Du schläfst acht Stunden, aber jede Nacht zu anderer Zeit? | scripts/2026-12-30-schlafenszeit/brief.md |
