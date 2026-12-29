@@ -12,3 +12,6 @@
 | 2026-12-30 | Pulses and LDL cholesterol | Linsen, Bohnen, Kichererbsen: klingt unspektakulär, oder? | scripts/2026-12-30-huelsenfruechte/brief.md |
 | 2026-12-30 | Nuts and mortality cohort | Eine Handvoll Nüsse täglich klingt fast zu einfach. | scripts/2026-12-30-nuesse/brief.md |
 | 2026-12-30 | Sleep regularity | Du schläfst acht Stunden, aber jede Nacht zu anderer Zeit? | scripts/2026-12-30-schlafenszeit/brief.md |
+| 2026-12-31 | Protein breakfast and evening snacking | Du lässt das Frühstück weg und snackst abends umso mehr. | scripts/2026-12-31-protein-fruehstueck/brief.md |
+| 2026-12-31 | Berries and cognitive decline cohort | Eine Schale Beeren soll dein Gedächtnis schützen? | scripts/2026-12-31-beeren-gehirn/brief.md |
+| 2026-12-31 | Iron absorption with vitamin C | Linsen sind eisenreich, aber dein Körper nimmt pflanzliches Eisen schlechter auf. | scripts/2026-12-31-eisen-vitamin-c/brief.md |
