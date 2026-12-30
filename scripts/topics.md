@@ -15,6 +15,9 @@
 | 2026-12-31 | Protein breakfast and evening snacking | Du lässt das Frühstück weg und snackst abends umso mehr. | scripts/2026-12-31-protein-fruehstueck/brief.md |
 | 2026-12-31 | Berries and cognitive decline cohort | Eine Schale Beeren soll dein Gedächtnis schützen? | scripts/2026-12-31-beeren-gehirn/brief.md |
 | 2026-12-31 | Iron absorption with vitamin C | Linsen sind eisenreich, aber dein Körper nimmt pflanzliches Eisen schlechter auf. | scripts/2026-12-31-eisen-vitamin-c/brief.md |
-| 2027-01-01 | Oat beta-glucan and LDL (EFSA) | Haferflocken gelten als langweilig. | scripts/2027-01-01-hafer-beta-glucan/brief.md |
-| 2027-01-01 | Cooked tomatoes and lycopene | Roh ist immer gesünder? | scripts/2027-01-01-tomaten-gekocht-lycopin/brief.md |
-| 2027-01-01 | Mediterranean diet PREDIMED | Olivenöl aufs Essen, um das Herz zu schützen? | scripts/2027-01-01-mediterran-olivenoel/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Oat beta-glucan and LDL (EFSA) | Haferflocken gelten als langweilig. | scripts/2027-01-01-hafer-beta-glucan/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Cooked tomatoes and lycopene | Roh ist immer gesünder? | scripts/2027-01-01-tomaten-gekocht-lycopin/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Mediterranean diet PREDIMED | Olivenöl aufs Essen, um das Herz zu schützen? | scripts/2027-01-01-mediterran-olivenoel/brief.md |
+| 2027-01-01 | Neujahr: add, don't ban (Oscarsson et al., food angle) | Neujahr und schon wieder Verbote auf dem Teller? | scripts/2027-01-01-fueg-hinzu-statt-verbieten/brief.md |
+| 2027-01-01 | Neujahr: daylight after late night (Burns et al. UK Biobank) | Lange Silvesternacht, schwerer Kopf, Sofa ruft? | scripts/2027-01-01-tageslicht-neustart/brief.md |
+| 2027-01-01 | Neujahr: smallest breakfast protein+fibre (Gwin & Leidy) | Neujahr, kein Hunger, kein Detox nötig. | scripts/2027-01-01-kleinstes-fruehstueck/brief.md |
