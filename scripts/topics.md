@@ -21,3 +21,6 @@
 | 2027-01-01 | Neujahr: add, don't ban (Oscarsson et al., food angle) | Neujahr und schon wieder Verbote auf dem Teller? | scripts/2027-01-01-fueg-hinzu-statt-verbieten/brief.md |
 | 2027-01-01 | Neujahr: daylight after late night (Burns et al. UK Biobank) | Lange Silvesternacht, schwerer Kopf, Sofa ruft? | scripts/2027-01-01-tageslicht-neustart/brief.md |
 | 2027-01-01 | Neujahr: smallest breakfast protein+fibre (Gwin & Leidy) | Neujahr, kein Hunger, kein Detox nötig. | scripts/2027-01-01-kleinstes-fruehstueck/brief.md |
+| 2027-01-02 | Oat beta-glucan and LDL (EFSA) | Dein Frühstück sieht unscheinbar aus, aber ein Stoff darin arbeitet leise mit. | scripts/2027-01-02-hafer-beta-glucan/brief.md |
+| 2027-01-02 | Cooked tomatoes and lycopene | Deine Tomatensauce verliert etwas, gewinnt aber an anderer Stelle. | scripts/2027-01-02-tomaten-gekocht-lycopin/brief.md |
+| 2027-01-02 | Mediterranean diet PREDIMED | Mehr Fett auf dem Teller, trotzdem weniger Ereignisse in der Studie? | scripts/2027-01-02-mediterran-olivenoel/brief.md |
