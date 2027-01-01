@@ -24,3 +24,6 @@
 | 2027-01-02 | Oat beta-glucan and LDL (EFSA) | Dein Frühstück sieht unscheinbar aus, aber ein Stoff darin arbeitet leise mit. | scripts/2027-01-02-hafer-beta-glucan/brief.md |
 | 2027-01-02 | Cooked tomatoes and lycopene | Deine Tomatensauce verliert etwas, gewinnt aber an anderer Stelle. | scripts/2027-01-02-tomaten-gekocht-lycopin/brief.md |
 | 2027-01-02 | Mediterranean diet PREDIMED | Mehr Fett auf dem Teller, trotzdem weniger Ereignisse in der Studie? | scripts/2027-01-02-mediterran-olivenoel/brief.md |
+| 2027-01-03 | Coffee/caffeine timing and sleep (Drake et al. 2013) | Dein Nachmittagskaffee ist längst leer, aber dein Schlaf zahlt vielleicht noch dafür. | scripts/2027-01-03-kaffee-koffein-schlaf/brief.md |
+| 2027-01-03 | Cooled cooked potatoes, resistant starch and glucose (Patterson et al. 2019) | Gekochte Kartoffeln kalt essen klingt nach Trick, aber die Wahrheit ist kleiner. | scripts/2027-01-03-kalte-kartoffeln-resistente-staerke/brief.md |
+| 2027-01-03 | Light walking breaks during prolonged sitting (Buffey et al. 2022) | Du sitzt stundenlang, stehst kurz auf und denkst: reicht doch, oder? | scripts/2027-01-03-gehpausen-statt-sitzen/brief.md |
