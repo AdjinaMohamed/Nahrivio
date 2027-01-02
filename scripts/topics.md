@@ -29,4 +29,5 @@
 | 2027-01-03 | Light walking breaks during prolonged sitting (Buffey et al. 2022) | Du sitzt stundenlang, stehst kurz auf und denkst: reicht doch, oder? | scripts/2027-01-03-gehpausen-statt-sitzen/brief.md |
 | 2027-01-04 | Soup preload and meal energy intake (Flood & Rolls 2007) | Eine Suppe vor dem Hauptgericht soll dich weniger essen lassen? | scripts/2027-01-04-suppe-vor-hauptgericht/brief.md |
 | 2027-01-04 | Cocoa flavanols and blood-vessel elasticity (EFSA 2012) | Dunkle Schokolade gilt als gesünder, aber warum eigentlich? | scripts/2027-01-04-kakao-flavanole/brief.md |
-| 2027-01-04 | Kiwifruit before bed and sleep (Lin et al. 2011) | Zwei Kiwi eine Stunde vor dem Schlafengehen, vier Wochen lang. | scripts/2027-01-04-kiwi-vor-schlaf/brief.md |
+| superseded (was 2027-01-04, replaced 2027-01-02: kiwis on Claude avoid-list) | Kiwifruit before bed and sleep (Lin et al. 2011) | Zwei Kiwi eine Stunde vor dem Schlafengehen, vier Wochen lang. | scripts/2027-01-04-kiwi-vor-schlaf/brief.md (removed) |
+| 2027-01-04 | Carbonated water, dyspepsia and constipation (Cuomo et al. 2002) | Sprudelwasser soll den Bauch eher aufblähen, oder? | scripts/2027-01-04-sprudelwasser-bauch/brief.md |
